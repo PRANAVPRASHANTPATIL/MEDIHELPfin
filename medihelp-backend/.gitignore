@@ -1,0 +1,28 @@
+# Node modules (too big to track)
+node_modules/
+
+# Environment variables (secrets)
+.env
+*.json
+*.yaml
+*.yml
+
+# Log files
+npm-debug.log*
+yarn-error.log*
+
+# Build output (generated, not source)
+dist/
+build/
+
+# Service account keys
+service-account.json
+firebase-adminsdk.json
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# IDE/editor junk
+.vscode/
+.idea/
